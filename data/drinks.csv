@@ -1,0 +1,29 @@
+id,name,serving,mg_min,mg_max,mg_midpoint,display_mg,basis
+cold-brew-16oz,Cold brew coffee,16 fl oz / 473 ml,200,350,275,200–350 mg,Estimate
+energy-drink-large-can,"Energy drink, large can",16 fl oz / 473 ml,160,300,230,160–300 mg,Label
+pre-workout-powder,Pre-workout powder,1 scoop,150,300,225,150–300 mg,Label
+caffeine-tablet,Caffeine tablet,1 tablet,200,200,200,200 mg,Label
+cold-brew-12oz,Cold brew coffee,12 fl oz / 355 ml,150,250,200,150–250 mg,Estimate
+energy-shot,Energy shot,2 fl oz / 60 ml,100,240,170,100–240 mg,Label
+brewed-coffee-12oz,"Brewed coffee, café cup",12 fl oz / 355 ml,145,145,145,145 mg,"USDA, scaled"
+espresso-double,"Espresso, double shot",2 fl oz / 60 ml,125,125,125,125 mg,"USDA, scaled"
+americano-12oz,Americano,12 fl oz / 355 ml,120,120,120,120 mg,Estimate
+brewed-coffee-8oz,Brewed coffee,8 fl oz / 240 ml,95,95,95,95 mg,USDA
+latte-or-cappuccino-12oz,Latte or cappuccino,12 fl oz / 355 ml,63,125,94,63–125 mg,Estimate
+energy-drink-can,"Energy drink, can",8.4 fl oz / 250 ml,80,80,80,80 mg,Label
+chai-latte-12oz,Chai latte,12 fl oz / 355 ml,40,95,67,40–95 mg,Estimate
+espresso-single,"Espresso, single shot",1 fl oz / 30 ml,63,63,63,63 mg,USDA
+instant-coffee-8oz,Instant coffee,8 fl oz / 240 ml,62,62,62,62 mg,USDA
+black-tea-8oz,Black tea,8 fl oz / 240 ml,47,47,47,47 mg,USDA
+yerba-mate-8oz,"Yerba maté, brewed",8 fl oz / 240 ml,30,50,40,30–50 mg,Estimate
+oolong-tea-8oz,Oolong tea,8 fl oz / 240 ml,37,37,37,37 mg,USDA
+matcha-whisked,"Matcha, whisked",1 tsp / ~1 g powder,30,40,35,30–40 mg,Estimate
+cola-12oz,Cola,12 fl oz / 355 ml,34,34,34,34 mg,Label
+green-tea-8oz,Green tea,8 fl oz / 240 ml,28,28,28,28 mg,USDA
+bottled-iced-tea-16oz,Bottled iced tea,16 fl oz / 473 ml,10,40,25,10–40 mg,Estimate
+dark-chocolate-1oz,Dark chocolate (70–85%),1 oz / 28 g,23,23,23,23 mg,USDA
+milk-chocolate-1oz,Milk chocolate,1 oz / 28 g,6,6,6,6 mg,USDA
+hot-cocoa-8oz,Hot cocoa,8 fl oz / 240 ml,5,5,5,5 mg,USDA
+chocolate-milk-8oz,Chocolate milk,8 fl oz / 240 ml,5,5,5,5 mg,USDA
+decaf-coffee-8oz,Decaf coffee,8 fl oz / 240 ml,2,5,3.5,2–5 mg,USDA
+herbal-tea-8oz,Herbal tea (no caffeine leaf),8 fl oz / 240 ml,0,0,0,0 mg,none

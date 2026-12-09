@@ -1,0 +1,307 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-09",
+  "sourceUrl": "https://caffcutoff.com/caffeine-content-chart/",
+  "disclaimer": "Representative estimates for planning and educational use only. Not medical advice; always prefer product labels when available.",
+  "metabolismPresets": [
+    { "id": "fast", "label": "Fast", "halfLifeHours": 4 },
+    { "id": "average", "label": "Average", "halfLifeHours": 5 },
+    { "id": "slow", "label": "Slow", "halfLifeHours": 7 }
+  ],
+  "planningTargets": {
+    "bedtimeTargetMg": 25,
+    "clearanceTargetMg": 5
+  },
+  "calculatorPresets": [
+    { "id": "brewed-coffee", "name": "Brewed coffee", "serving": "8 fl oz / 240 ml", "mg": 95 },
+    { "id": "espresso", "name": "Espresso", "serving": "1 shot", "mg": 63 },
+    { "id": "americano", "name": "Americano", "serving": "12 fl oz / 355 ml", "mg": 120 },
+    { "id": "black-tea", "name": "Black tea", "serving": "8 fl oz / 240 ml", "mg": 47 },
+    { "id": "green-tea", "name": "Green tea", "serving": "8 fl oz / 240 ml", "mg": 28 },
+    { "id": "energy-drink", "name": "Energy drink", "serving": "8.4 fl oz / 250 ml", "mg": 80 },
+    { "id": "cola", "name": "Cola", "serving": "12 fl oz / 355 ml", "mg": 34 },
+    { "id": "pre-workout", "name": "Pre-workout", "serving": "1 serving", "mg": 150 }
+  ],
+  "drinks": [
+    {
+      "id": "cold-brew-16oz",
+      "name": "Cold brew coffee",
+      "serving": "16 fl oz / 473 ml",
+      "mgMin": 200,
+      "mgMax": 350,
+      "mgMidpoint": 275,
+      "displayMg": "200–350 mg",
+      "basis": "Estimate"
+    },
+    {
+      "id": "energy-drink-large-can",
+      "name": "Energy drink, large can",
+      "serving": "16 fl oz / 473 ml",
+      "mgMin": 160,
+      "mgMax": 300,
+      "mgMidpoint": 230,
+      "displayMg": "160–300 mg",
+      "basis": "Label"
+    },
+    {
+      "id": "pre-workout-powder",
+      "name": "Pre-workout powder",
+      "serving": "1 scoop",
+      "mgMin": 150,
+      "mgMax": 300,
+      "mgMidpoint": 225,
+      "displayMg": "150–300 mg",
+      "basis": "Label"
+    },
+    {
+      "id": "caffeine-tablet",
+      "name": "Caffeine tablet",
+      "serving": "1 tablet",
+      "mgMin": 200,
+      "mgMax": 200,
+      "mgMidpoint": 200,
+      "displayMg": "200 mg",
+      "basis": "Label"
+    },
+    {
+      "id": "cold-brew-12oz",
+      "name": "Cold brew coffee",
+      "serving": "12 fl oz / 355 ml",
+      "mgMin": 150,
+      "mgMax": 250,
+      "mgMidpoint": 200,
+      "displayMg": "150–250 mg",
+      "basis": "Estimate"
+    },
+    {
+      "id": "energy-shot",
+      "name": "Energy shot",
+      "serving": "2 fl oz / 60 ml",
+      "mgMin": 100,
+      "mgMax": 240,
+      "mgMidpoint": 170,
+      "displayMg": "100–240 mg",
+      "basis": "Label"
+    },
+    {
+      "id": "brewed-coffee-12oz",
+      "name": "Brewed coffee, café cup",
+      "serving": "12 fl oz / 355 ml",
+      "mgMin": 145,
+      "mgMax": 145,
+      "mgMidpoint": 145,
+      "displayMg": "145 mg",
+      "basis": "USDA, scaled"
+    },
+    {
+      "id": "espresso-double",
+      "name": "Espresso, double shot",
+      "serving": "2 fl oz / 60 ml",
+      "mgMin": 125,
+      "mgMax": 125,
+      "mgMidpoint": 125,
+      "displayMg": "125 mg",
+      "basis": "USDA, scaled"
+    },
+    {
+      "id": "americano-12oz",
+      "name": "Americano",
+      "serving": "12 fl oz / 355 ml",
+      "mgMin": 120,
+      "mgMax": 120,
+      "mgMidpoint": 120,
+      "displayMg": "120 mg",
+      "basis": "Estimate"
+    },
+    {
+      "id": "brewed-coffee-8oz",
+      "name": "Brewed coffee",
+      "serving": "8 fl oz / 240 ml",
+      "mgMin": 95,
+      "mgMax": 95,
+      "mgMidpoint": 95,
+      "displayMg": "95 mg",
+      "basis": "USDA"
+    },
+    {
+      "id": "latte-or-cappuccino-12oz",
+      "name": "Latte or cappuccino",
+      "serving": "12 fl oz / 355 ml",
+      "mgMin": 63,
+      "mgMax": 125,
+      "mgMidpoint": 94,
+      "displayMg": "63–125 mg",
+      "basis": "Estimate"
+    },
+    {
+      "id": "energy-drink-can",
+      "name": "Energy drink, can",
+      "serving": "8.4 fl oz / 250 ml",
+      "mgMin": 80,
+      "mgMax": 80,
+      "mgMidpoint": 80,
+      "displayMg": "80 mg",
+      "basis": "Label"
+    },
+    {
+      "id": "chai-latte-12oz",
+      "name": "Chai latte",
+      "serving": "12 fl oz / 355 ml",
+      "mgMin": 40,
+      "mgMax": 95,
+      "mgMidpoint": 67,
+      "displayMg": "40–95 mg",
+      "basis": "Estimate"
+    },
+    {
+      "id": "espresso-single",
+      "name": "Espresso, single shot",
+      "serving": "1 fl oz / 30 ml",
+      "mgMin": 63,
+      "mgMax": 63,
+      "mgMidpoint": 63,
+      "displayMg": "63 mg",
+      "basis": "USDA"
+    },
+    {
+      "id": "instant-coffee-8oz",
+      "name": "Instant coffee",
+      "serving": "8 fl oz / 240 ml",
+      "mgMin": 62,
+      "mgMax": 62,
+      "mgMidpoint": 62,
+      "displayMg": "62 mg",
+      "basis": "USDA"
+    },
+    {
+      "id": "black-tea-8oz",
+      "name": "Black tea",
+      "serving": "8 fl oz / 240 ml",
+      "mgMin": 47,
+      "mgMax": 47,
+      "mgMidpoint": 47,
+      "displayMg": "47 mg",
+      "basis": "USDA"
+    },
+    {
+      "id": "yerba-mate-8oz",
+      "name": "Yerba maté, brewed",
+      "serving": "8 fl oz / 240 ml",
+      "mgMin": 30,
+      "mgMax": 50,
+      "mgMidpoint": 40,
+      "displayMg": "30–50 mg",
+      "basis": "Estimate"
+    },
+    {
+      "id": "oolong-tea-8oz",
+      "name": "Oolong tea",
+      "serving": "8 fl oz / 240 ml",
+      "mgMin": 37,
+      "mgMax": 37,
+      "mgMidpoint": 37,
+      "displayMg": "37 mg",
+      "basis": "USDA"
+    },
+    {
+      "id": "matcha-whisked",
+      "name": "Matcha, whisked",
+      "serving": "1 tsp / ~1 g powder",
+      "mgMin": 30,
+      "mgMax": 40,
+      "mgMidpoint": 35,
+      "displayMg": "30–40 mg",
+      "basis": "Estimate"
+    },
+    {
+      "id": "cola-12oz",
+      "name": "Cola",
+      "serving": "12 fl oz / 355 ml",
+      "mgMin": 34,
+      "mgMax": 34,
+      "mgMidpoint": 34,
+      "displayMg": "34 mg",
+      "basis": "Label"
+    },
+    {
+      "id": "green-tea-8oz",
+      "name": "Green tea",
+      "serving": "8 fl oz / 240 ml",
+      "mgMin": 28,
+      "mgMax": 28,
+      "mgMidpoint": 28,
+      "displayMg": "28 mg",
+      "basis": "USDA"
+    },
+    {
+      "id": "bottled-iced-tea-16oz",
+      "name": "Bottled iced tea",
+      "serving": "16 fl oz / 473 ml",
+      "mgMin": 10,
+      "mgMax": 40,
+      "mgMidpoint": 25,
+      "displayMg": "10–40 mg",
+      "basis": "Estimate"
+    },
+    {
+      "id": "dark-chocolate-1oz",
+      "name": "Dark chocolate (70–85%)",
+      "serving": "1 oz / 28 g",
+      "mgMin": 23,
+      "mgMax": 23,
+      "mgMidpoint": 23,
+      "displayMg": "23 mg",
+      "basis": "USDA"
+    },
+    {
+      "id": "milk-chocolate-1oz",
+      "name": "Milk chocolate",
+      "serving": "1 oz / 28 g",
+      "mgMin": 6,
+      "mgMax": 6,
+      "mgMidpoint": 6,
+      "displayMg": "6 mg",
+      "basis": "USDA"
+    },
+    {
+      "id": "hot-cocoa-8oz",
+      "name": "Hot cocoa",
+      "serving": "8 fl oz / 240 ml",
+      "mgMin": 5,
+      "mgMax": 5,
+      "mgMidpoint": 5,
+      "displayMg": "5 mg",
+      "basis": "USDA"
+    },
+    {
+      "id": "chocolate-milk-8oz",
+      "name": "Chocolate milk",
+      "serving": "8 fl oz / 240 ml",
+      "mgMin": 5,
+      "mgMax": 5,
+      "mgMidpoint": 5,
+      "displayMg": "5 mg",
+      "basis": "USDA"
+    },
+    {
+      "id": "decaf-coffee-8oz",
+      "name": "Decaf coffee",
+      "serving": "8 fl oz / 240 ml",
+      "mgMin": 2,
+      "mgMax": 5,
+      "mgMidpoint": 3.5,
+      "displayMg": "2–5 mg",
+      "basis": "USDA"
+    },
+    {
+      "id": "herbal-tea-8oz",
+      "name": "Herbal tea (no caffeine leaf)",
+      "serving": "8 fl oz / 240 ml",
+      "mgMin": 0,
+      "mgMax": 0,
+      "mgMidpoint": 0,
+      "displayMg": "0 mg",
+      "basis": "none"
+    }
+  ]
+}
